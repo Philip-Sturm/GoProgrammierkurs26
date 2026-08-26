@@ -6,7 +6,7 @@ package gerade_zahlen_filtern
 // Die Funktion wird automatisch durch die zugehörige Testdatei geprüft.
 
 func FilterEven(numbers []int) []int {
-    var evenNumbers []int
+    evenNumbers:= []int{}
 
     // TODO: Füge nur gerade Zahlen hinzu.
 
